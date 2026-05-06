@@ -70,6 +70,7 @@ public class MyHashMap<K, V> implements MyMap<K, V> {
                 newTable[index] = e;
                 e = next;
             }
+
         }
     }
 
@@ -103,6 +104,7 @@ public class MyHashMap<K, V> implements MyMap<K, V> {
         Entry<K, V> e = table[index];
 
         while (e != null) {
+
             if (e.hash == hash && (key.equals(e.key))) {
                 e.value = value;
                 return;
@@ -120,9 +122,11 @@ public class MyHashMap<K, V> implements MyMap<K, V> {
             Entry<K, V> e = table[0];
 
             while (e != null) {
+
                 if (e.key == null) {  // Ищем entry с null ключом
                     return e.value;
                 }
+
                 e = e.next;
             }
             return null;
