@@ -123,7 +123,7 @@ public class MyHashMap<K, V> implements MyMap<K, V> {
 
             while (e != null) {
 
-                if (e.key == null) {  // Ищем entry с null ключом
+                if (e.key == null) {
                     return e.value;
                 }
 
