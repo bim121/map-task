@@ -98,7 +98,6 @@ public class MyHashMap<K, V> implements MyMap<K, V> {
             return;
         }
 
-
         int hash = hash(key.hashCode());
         int index = indexFor(hash, capacity);
         Entry<K, V> e = table[index];
@@ -109,6 +108,7 @@ public class MyHashMap<K, V> implements MyMap<K, V> {
                 e.value = value;
                 return;
             }
+
             e = e.next;
         }
 
